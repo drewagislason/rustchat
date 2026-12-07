@@ -1,0 +1,21 @@
+# Cargo build output (like obj/ and bin/ in C)
+/target/
+
+# Backup files left by rustfmt
+**/*.rs.bk
+
+# Debug symbols and profiling output
+*.pdb
+*.profraw
+*.profdata
+
+# macOS and editors
+.DS_Store
+*.sublime-workspace
+.vscode/
+.idea/
+
+# Local environment and secrets (for example server identity keys)
+.env
+*.pem
+*.key
