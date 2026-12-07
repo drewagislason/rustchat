@@ -1,6 +1,12 @@
-[package]
-name = "rustchat"
+[workspace]
+resolver = "3"
+members = [
+    "crates/rustchat-core",
+    "crates/rustserver",
+    "crates/rustchat",
+]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
-
-[dependencies]
+repository = "https://github.com/drewagislason/rustchat"

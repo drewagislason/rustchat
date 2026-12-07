@@ -5,3 +5,17 @@ version = 4
 [[package]]
 name = "rustchat"
 version = "0.1.0"
+dependencies = [
+ "rustchat-core",
+]
+
+[[package]]
+name = "rustchat-core"
+version = "0.1.0"
+
+[[package]]
+name = "rustserver"
+version = "0.1.0"
+dependencies = [
+ "rustchat-core",
+]

@@ -1,0 +1,8 @@
+[package]
+name = "rustchat"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+
+[dependencies]
+rustchat-core = { path = "../rustchat-core" }
