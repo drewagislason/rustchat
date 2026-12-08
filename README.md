@@ -171,9 +171,8 @@ users are printed first. Press Ctrl-C in the server window to quit; it asks
 
 ## YAML files
 
-The files have the same format as flychat's; only the names changed. rustserver reads and writes
-`flyusers.yaml` and `flytopics.yaml` in the current folder. To move a flyserver setup over,
-copy `flyusers.yaml` to `flyusers.yaml` and `flytopics.yaml` to `flytopics.yaml`.
+The files have the same names and format as flychat's, so the same files work with both servers.
+rustserver reads and writes `flyusers.yaml` and `flytopics.yaml` in the current folder.
 
 `flyusers.yaml`:
 
@@ -209,7 +208,7 @@ ChatTopics:
     description: password protected
 ```
 
-Both programs also use `flychat.yaml` for the server host and port (flychat: `flychat.yaml`).
+Both programs also use `flychat.yaml` for the server host and port, the same file as flychat.
 The client saves it on exit, so the last host and port you used become the default.
 
 ```
@@ -248,8 +247,6 @@ The programs print the same text as flychat and flyserver, byte for byte, except
 
 - The programs print their own names (`rustchat`, `rustserver`) where the C programs print
   `flychat`, `flyserver`.
-- File names: `flychat.yaml`, `flyusers.yaml` and `flytopics.yaml` instead of `flychat.yaml`,
-  `flyusers.yaml` and `flytopics.yaml`. The format is the same.
 - Missing files: flychat and flyserver crash (segmentation fault) if `flychat.yaml` or the server
   YAML files are missing. rustchat uses defaults if `flychat.yaml` is missing; rustserver prints
   `Couldn't read flyusers.yaml` (or `flytopics.yaml`), shows the (empty) loaded lists and

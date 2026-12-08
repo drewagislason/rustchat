@@ -1,13 +1,13 @@
 //! The YAML files, ported from `flychat/lib/flychatyaml.c` and `flychatyamlserv.c`.
 //!
-//! | File              | C name           | Used by            | Holds                          |
-//! | ----------------- | ---------------- | ------------------ | ------------------------------ |
-//! | `flychat.yaml`   | `flychat.yaml`   | client and server  | `ChatServer:` host and port    |
-//! | `flyusers.yaml`  | `flyusers.yaml`  | server             | `ChatUsers:` users             |
-//! | `flytopics.yaml` | `flytopics.yaml` | server             | `ChatTopics:` topics           |
+//! | File              | Used by            | Holds                       |
+//! | ----------------- | ------------------ | --------------------------- |
+//! | `flychat.yaml`    | client and server  | `ChatServer:` host and port |
+//! | `flyusers.yaml`   | server             | `ChatUsers:` users          |
+//! | `flytopics.yaml`  | server             | `ChatTopics:` topics        |
 //!
 //! All files are read from and written to the current directory. The contents are identical to
-//! the C files, so the C files can simply be copied or renamed.
+//! the C files, so the same files work with both the C and the Rust programs.
 //!
 //! # Why not a YAML library
 //!
