@@ -2,9 +2,9 @@
 //!
 //! | File              | C name           | Used by            | Holds                          |
 //! | ----------------- | ---------------- | ------------------ | ------------------------------ |
-//! | `rustchat.yaml`   | `flychat.yaml`   | client and server  | `ChatServer:` host and port    |
-//! | `rustusers.yaml`  | `flyusers.yaml`  | server             | `ChatUsers:` users             |
-//! | `rusttopics.yaml` | `flytopics.yaml` | server             | `ChatTopics:` topics           |
+//! | `flychat.yaml`   | `flychat.yaml`   | client and server  | `ChatServer:` host and port    |
+//! | `flyusers.yaml`  | `flyusers.yaml`  | server             | `ChatUsers:` users             |
+//! | `flytopics.yaml` | `flytopics.yaml` | server             | `ChatTopics:` topics           |
 //!
 //! All files are read from and written to the current directory. The contents are identical to
 //! the C files, so the C files can simply be copied or renamed.
@@ -48,13 +48,13 @@ use crate::{CHAT_PACKET_SIZE, CHAT_TOPICS_MAX};
 use std::fs;
 
 /// Client and server config file (C: `flychat.yaml`).
-pub const CHAT_FILE: &str = "rustchat.yaml";
+pub const CHAT_FILE: &str = "flychat.yaml";
 
 /// Server user file (C: `flyusers.yaml`).
-pub const USERS_FILE: &str = "rustusers.yaml";
+pub const USERS_FILE: &str = "flyusers.yaml";
 
 /// Server topic file (C: `flytopics.yaml`).
-pub const TOPICS_FILE: &str = "rusttopics.yaml";
+pub const TOPICS_FILE: &str = "flytopics.yaml";
 
 /// A topic on the server (C: `flyChatTopic_t`). A slot with an empty `topic` is unused.
 #[derive(Debug, Clone, Default, PartialEq, Eq)]

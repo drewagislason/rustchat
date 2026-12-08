@@ -12,8 +12,8 @@
 //! -v     verbose
 //! ```
 //!
-//! The host and port default to `127.0.0.1` and `4242`, or what `rustchat.yaml` in the current
-//! directory says. After a successful session they are saved back to `rustchat.yaml`.
+//! The host and port default to `127.0.0.1` and `4242`, or what `flychat.yaml` in the current
+//! directory says. After a successful session they are saved back to `flychat.yaml`.
 //!
 //! # Modules
 //!

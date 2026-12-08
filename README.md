@@ -66,7 +66,7 @@ the #admin topic if you want to contact only administrators. All other #topics a
 users. Topics are not case sensitive: #BIRDS is the same as #birds or #Birds.
 
 You can connect rustchat to any rustserver or flyserver (host and port, IPv6 or IPv4). The
-command line help is shown below. With no options, the host and port come from `rustchat.yaml`.
+command line help is shown below. With no options, the host and port come from `flychat.yaml`.
 
 ```
 $ rustchat --help
@@ -172,10 +172,10 @@ users are printed first. Press Ctrl-C in the server window to quit; it asks
 ## YAML files
 
 The files have the same format as flychat's; only the names changed. rustserver reads and writes
-`rustusers.yaml` and `rusttopics.yaml` in the current folder. To move a flyserver setup over,
-copy `flyusers.yaml` to `rustusers.yaml` and `flytopics.yaml` to `rusttopics.yaml`.
+`flyusers.yaml` and `flytopics.yaml` in the current folder. To move a flyserver setup over,
+copy `flyusers.yaml` to `flyusers.yaml` and `flytopics.yaml` to `flytopics.yaml`.
 
-`rustusers.yaml`:
+`flyusers.yaml`:
 
 ```
 ChatUsers:
@@ -196,7 +196,7 @@ ChatUsers:
       - birds
 ```
 
-`rusttopics.yaml`:
+`flytopics.yaml`:
 
 ```
 ChatTopics:
@@ -209,7 +209,7 @@ ChatTopics:
     description: password protected
 ```
 
-Both programs also use `rustchat.yaml` for the server host and port (flychat: `flychat.yaml`).
+Both programs also use `flychat.yaml` for the server host and port (flychat: `flychat.yaml`).
 The client saves it on exit, so the last host and port you used become the default.
 
 ```
@@ -248,11 +248,11 @@ The programs print the same text as flychat and flyserver, byte for byte, except
 
 - The programs print their own names (`rustchat`, `rustserver`) where the C programs print
   `flychat`, `flyserver`.
-- File names: `rustchat.yaml`, `rustusers.yaml` and `rusttopics.yaml` instead of `flychat.yaml`,
+- File names: `flychat.yaml`, `flyusers.yaml` and `flytopics.yaml` instead of `flychat.yaml`,
   `flyusers.yaml` and `flytopics.yaml`. The format is the same.
 - Missing files: flychat and flyserver crash (segmentation fault) if `flychat.yaml` or the server
-  YAML files are missing. rustchat uses defaults if `rustchat.yaml` is missing; rustserver prints
-  `Couldn't read rustusers.yaml` (or `rusttopics.yaml`), shows the (empty) loaded lists and
+  YAML files are missing. rustchat uses defaults if `flychat.yaml` is missing; rustserver prints
+  `Couldn't read flyusers.yaml` (or `flytopics.yaml`), shows the (empty) loaded lists and
   exits with status 1.
 - CPU use: the flyserver loop never sleeps while clients are connected, so it keeps one CPU core
   busy. rustserver sleeps 5 ms when nothing happened. flychat spins if stdin is not a terminal;
@@ -269,7 +269,7 @@ The programs print the same text as flychat and flyserver, byte for byte, except
 - Neither program has a version option (`--version` prints `bad parameter`), same as C.
 
 Things kept the same on purpose, even though they look odd: the `szLine` lines printed when
-reading `rustchat.yaml`, the debug lines the server prints, the `ALERT!` message and hex dump
+reading `flychat.yaml`, the debug lines the server prints, the `ALERT!` message and hex dump
 when a packet fails to decrypt (it is only printed when the first decrypted byte happens not to be
 printable, which is random), passwords cut to 22 characters when loaded, and `:newtopic` keeping
 the `:` in a topic password.

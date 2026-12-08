@@ -1,0 +1,34 @@
+ChatUsers:
+  drew:
+    pwd: portimer
+    description: Show me the way to go home...
+    admin: TRUE
+    following:
+      - admin
+      - all
+      - birds
+      - bees
+      - hidden
+  alicia:
+    pwd: cats
+    description: an excellent wife, who can find?
+    admin: FALSE
+    following:
+      - all
+      - birds
+      - hidden
+  elanor:
+    pwd: dogs
+    description: daughter extraordinaire
+    admin: FALSE
+    following:
+      - all
+      - hidden
+      - birds
+  bubba:
+    pwd: gump
+    description: I love shrimp
+    admin: FALSE
+    following:
+      - all
+      - birds

@@ -68,10 +68,10 @@ fn start_server(port: u16) -> ServerGuard {
     let dir = std::env::temp_dir().join(format!("rustserver-test-{}-{}", std::process::id(), port));
     let _ = fs::remove_dir_all(&dir);
     fs::create_dir_all(&dir).unwrap();
-    fs::write(dir.join("rustusers.yaml"), USERS_YAML).unwrap();
-    fs::write(dir.join("rusttopics.yaml"), TOPICS_YAML).unwrap();
+    fs::write(dir.join("flyusers.yaml"), USERS_YAML).unwrap();
+    fs::write(dir.join("flytopics.yaml"), TOPICS_YAML).unwrap();
     fs::write(
-        dir.join("rustchat.yaml"),
+        dir.join("flychat.yaml"),
         format!("ChatServer:\n  host: 127.0.0.1\n  port: {}\n", port),
     )
     .unwrap();

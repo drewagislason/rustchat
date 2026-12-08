@@ -1,0 +1,14 @@
+ChatTopics:
+  admin:
+    description: administrators
+  all:
+    description: everyone
+  birds:
+    description: anything to do with birds
+  hidden:
+    pwd: pwd
+    description: password protected
+  bugs:
+    description: ants and grasshoppers
+  bees:
+    description: Sweet as honey!

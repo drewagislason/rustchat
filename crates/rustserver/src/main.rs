@@ -12,9 +12,9 @@
 //! -v     verbose
 //! ```
 //!
-//! On startup it reads `rusttopics.yaml`, `rustusers.yaml` and `rustchat.yaml` from the current
+//! On startup it reads `flytopics.yaml`, `flyusers.yaml` and `flychat.yaml` from the current
 //! directory (see [`rustchat_core::yaml`]). The host and port on the command line override the
-//! ones in `rustchat.yaml`. Press Ctrl-C and answer `y` to quit; the YAML files are saved first.
+//! ones in `flychat.yaml`. Press Ctrl-C and answer `y` to quit; the YAML files are saved first.
 //!
 //! # Modules
 //!
